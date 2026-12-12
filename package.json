@@ -10,6 +10,6 @@
   "author": "Adrian Adewunmi",
   "license": "ISC",
   "dependencies": {
-    "mongoose": "^8.8.3"
+    "mongoose": "^9.13.4"
   }
 }
